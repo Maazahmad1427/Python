@@ -1,4 +1,4 @@
-#dictionary is mutabke unordered and do not allow duplicate key
+#dictionary is mutable unordered and do not allow duplicate key
 intro = {
     "name" : "maaz",
     "father name" : "ahmad",
